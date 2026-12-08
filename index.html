@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Step into the creative director’s seat and build a fashion campaign for an upcoming drop.">
+  <meta name="theme-color" content="#f7f4ed">
+  <title>Style the Drop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header class="masthead frame">
+    <a class="wordmark" href="./">STYLE THE DROP<span>.</span></a>
+    <span class="label">The campaign studio</span>
+  </header>
+  <main class="frame">
+    <section id="intro" class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="label eyebrow">A fashion marketing game</p>
+        <h1 id="intro-title">You’re the <em>creative</em> director.</h1>
+        <p class="deck">The new collection at Studio Rue is ready. Pick the product, find your audience, and decide where the campaign goes live.</p>
+        <button id="start" class="primary" type="button">Build Your Campaign</button>
+      </div>
+      <figure class="cover">
+        <img src="./bag.jpg" alt="Glossy cherry-red shoulder bag styled against a charcoal coat" fetchpriority="high">
+        <figcaption class="label">Studio Rue / Cherry-red shoulder bag</figcaption>
+      </figure>
+    </section>
+    <section id="studio" aria-labelledby="step-title" hidden>
+      <nav aria-label="Campaign progress"><ol class="progress" id="progress"></ol></nav>
+      <form id="campaign-form">
+        <fieldset>
+          <legend id="step-title" tabindex="-1"></legend>
+          <p id="step-description" class="deck"></p>
+          <div id="options" class="options"></div>
+        </fieldset>
+        <p id="choice-error" role="alert" hidden>Choose an option to continue.</p>
+        <div class="controls">
+          <button id="back" class="secondary" type="button">Back</button>
+          <button id="next" class="primary" type="submit">Continue</button>
+        </div>
+      </form>
+    </section>
+    <section id="result" class="result" aria-labelledby="result-title" hidden>
+      <figure class="cover">
+        <img id="result-image" alt="">
+        <figcaption id="result-product" class="label"></figcaption>
+      </figure>
+      <div class="result-copy">
+        <p class="label eyebrow">Your campaign brief</p>
+        <h2 id="result-title" tabindex="-1"></h2>
+        <p id="result-target" class="label target"></p>
+        <h3 class="label">Sample caption</h3>
+        <blockquote id="result-caption"></blockquote>
+        <h3 id="result-platform" class="label"></h3>
+        <p id="result-idea"></p>
+        <button id="reset" class="primary" type="button">Style Another Drop</button>
+      </div>
+    </section>
+  </main>
+  <footer class="frame label"><span>Style the Drop</span><span>Digital Marketing Class Project</span></footer>
+</body>
+</html>
